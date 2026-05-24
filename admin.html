@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Admin Panel</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="admin.html">Admin</a>
+          <a data-nav href="brand-dashboard.html">Brand</a>
+          <a data-nav href="influencer-dashboard.html">Influencer</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="index.html">Public</a>
+          <a class="btn btn-primary" href="brand-dashboard.html">Exit admin</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <div class="card">
+            <div class="page-header">
+              <div>
+                <h1>Admin panel</h1>
+                <p>User management, campaign moderation, payments, and analytics.</p>
+              </div>
+              <span class="pill">FYUTR.AI Ops</span>
+            </div>
+
+            <div class="grid-3">
+              <div class="card card-muted">
+                <strong>Users</strong>
+                <div class="card-sub">View influencers and brands, flags and status.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Campaigns</strong>
+                <div class="card-sub">Approve campaigns, remove spam, enforce policies.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Payments</strong>
+                <div class="card-sub">Commission tracking and dispute handling.</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <table class="table" aria-label="Admin table">
+              <thead>
+                <tr>
+                  <th>Type</th>
+                  <th>Name</th>
+                  <th>Status</th>
+                  <th>Notes</th>
+                  <th class="right">Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Campaign</td>
+                  <td><strong>Launch Week Reels</strong></td>
+                  <td><span class="pill">Pending</span></td>
+                  <td>Auto-flag: missing usage terms</td>
+                  <td class="right">
+                    <button class="btn btn-sm btn-success" type="button">Approve</button>
+                    <button class="btn btn-sm btn-danger" type="button">Remove</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Influencer</td>
+                  <td><strong>Meera Kapoor</strong></td>
+                  <td><span class="pill">Active</span></td>
+                  <td>Verified IG connected</td>
+                  <td class="right"><button class="btn btn-sm" type="button">View</button></td>
+                </tr>
+                <tr>
+                  <td>Brand</td>
+                  <td><strong>Cafe Bloom</strong></td>
+                  <td><span class="pill">Active</span></td>
+                  <td>Commission tier: standard</td>
+                  <td class="right"><button class="btn btn-sm" type="button">View</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <aside class="card">
+            <p class="card-title" style="margin:0;">Analytics snapshot</p>
+            <p class="card-sub">Example KPIs (static).</p>
+            <div class="divider"></div>
+            <div class="list">
+              <div class="card card-muted"><strong>Platform revenue</strong><div class="card-sub">₹ 8,40,000</div></div>
+              <div class="card card-muted"><strong>Active users</strong><div class="card-sub">4,128</div></div>
+              <div class="card card-muted"><strong>Campaign success rate</strong><div class="card-sub">86%</div></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

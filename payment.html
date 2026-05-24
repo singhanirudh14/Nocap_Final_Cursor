@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Payments (Escrow)</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Brand</a>
+          <a data-nav href="influencer-dashboard.html">Influencer</a>
+          <a data-nav href="payment.html">Payments</a>
+          <a data-nav href="chat.html">Messages</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="applications.html">Applications</a>
+          <a class="btn btn-primary" href="reviews.html">Reviews</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <div class="card">
+            <div class="page-header">
+              <div>
+                <h1>Payments (Escrow)</h1>
+                <p>Brand pays → funds held → deliverables approved → payment released (or financed via “Pay later”).</p>
+              </div>
+              <div class="actions">
+                <a class="btn" href="chat.html">Open chat</a>
+                <button class="btn btn-primary" type="button">Release payment</button>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="card card-muted">
+                <strong>Step 1 — Brand pays</strong>
+                <div class="card-sub">Collect payment and place it into escrow.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Step 2 — Funds held</strong>
+                <div class="card-sub">Protected until deliverables are approved.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Step 3 — Work completed</strong>
+                <div class="card-sub">Creator submits proof/links for review.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Step 4 — Release</strong>
+                <div class="card-sub">Payment released to creator (minus commission).</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <table class="table" aria-label="Transactions">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Campaign</th>
+                  <th>Status</th>
+                  <th class="right">Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Mar 16</td>
+                  <td><strong>Launch Week Reels</strong></td>
+                  <td><span class="pill">Held in escrow</span></td>
+                  <td class="right">₹35,000</td>
+                </tr>
+                <tr>
+                  <td>Mar 02</td>
+                  <td><strong>PR / Tasting Event</strong></td>
+                  <td><span class="pill">Released</span></td>
+                  <td class="right">₹40,000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <aside class="card">
+            <p class="card-title" style="margin:0;">Payment summary</p>
+            <p class="card-sub">Example calculation for a single collaboration + financing options.</p>
+            <div class="divider"></div>
+            <div class="list">
+              <div class="card card-muted">
+                <strong>Creator payout</strong>
+                <div class="card-sub">₹35,000</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Platform commission</strong>
+                <div class="card-sub">10% (₹3,500)</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Total charge</strong>
+                <div class="card-sub">₹38,500</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <form class="form" data-toast="Payment initiated (demo)">
+              <div class="field">
+                <label for="method">Payment method</label>
+                <select id="method" class="select">
+                  <option>Card</option>
+                  <option>UPI</option>
+                  <option>Netbanking</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" type="submit">Pay & fund escrow</button>
+              <div class="helper">Or use marketing finance:</div>
+              <a class="btn btn-sm" href="marketing-finance.html">Pay later with FYUTR.AI Finance</a>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

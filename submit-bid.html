@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Submit Proposal</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="index.html#how">How it works</a>
+          <a data-nav href="marketplace.html">Campaigns</a>
+          <a data-nav href="influencer-profile.html">Creators</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="login.html">Login</a>
+          <a class="btn btn-primary" href="signup.html">Sign up</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <div class="card">
+            <div class="page-header">
+              <div>
+                <h1>Submit proposal</h1>
+                <p>Campaign: Cafe Bloom — “Launch Week Reels”</p>
+              </div>
+              <div class="actions">
+                <a class="btn" href="campaign-detail.html">Back to details</a>
+              </div>
+            </div>
+
+            <form class="form" data-toast="Proposal submitted (demo)">
+              <div class="form-row">
+                <div class="field">
+                  <label for="price">Offer price</label>
+                  <input id="price" class="input" placeholder="₹ 25,000" required />
+                  <div class="helper">Include your total for deliverables (posts + stories).</div>
+                </div>
+                <div class="field">
+                  <label for="eta">Estimated delivery time</label>
+                  <select id="eta" class="select" required>
+                    <option value="">Select…</option>
+                    <option>7 days</option>
+                    <option>10 days</option>
+                    <option selected>14 days</option>
+                    <option>21 days</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="coins">FYUTR.AI coin bid</label>
+                <input id="coins" class="input" type="number" min="0" placeholder="e.g., 22 coins" required />
+                <div class="helper">
+                  Current bids: 1st — 20 coins, 2nd — 15 coins. To be on top, bid &gt; 20 coins.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="msg">Message to brand</label>
+                <textarea id="msg" class="textarea" placeholder="Share your concept, approach, and why you're a fit…" required></textarea>
+              </div>
+
+              <div class="field">
+                <label for="file">Attachment (optional)</label>
+                <input id="file" class="input" type="file" />
+                <div class="helper">Pitch deck, sample reel, case study, etc.</div>
+              </div>
+
+              <div class="card-row" style="justify-content:space-between; align-items:center;">
+                <a class="pill" href="influencer-dashboard.html">Go to dashboard</a>
+                <button class="btn btn-primary" type="submit">Submit proposal</button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="card">
+            <p class="card-title" style="margin:0;">Quick checklist</p>
+            <p class="card-sub">Improve acceptance by making scope clear.</p>
+            <div class="divider"></div>
+            <div class="list">
+              <div class="card card-muted"><strong>Deliverables</strong><div class="card-sub">Confirm 2 posts + 3 stories</div></div>
+              <div class="card card-muted"><strong>Timeline</strong><div class="card-sub">Mention shoot + edit dates</div></div>
+              <div class="card card-muted"><strong>Usage</strong><div class="card-sub">Organic only or paid usage?</div></div>
+              <div class="card card-muted"><strong>Reporting</strong><div class="card-sub">Share reach/engagement after posting</div></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

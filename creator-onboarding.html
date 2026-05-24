@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Influencer Profile</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="influencer-dashboard.html">Dashboard</a>
+          <a data-nav href="marketplace.html">Marketplace</a>
+          <a data-nav href="chat.html">Messages</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="index.html">Public site</a>
+          <a class="btn btn-primary" href="influencer-dashboard.html">Save & exit</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="app">
+        <aside class="sidebar">
+          <div class="side-title">Profile</div>
+          <nav class="side-nav">
+            <a data-nav href="influencer-dashboard.html">Dashboard</a>
+            <a data-nav href="influencer-profile.html">Edit profile</a>
+            <a data-nav href="reviews.html">Reviews</a>
+            <a data-nav href="payment.html">Payments</a>
+          </nav>
+          <div class="divider"></div>
+          <div class="side-title">Explore</div>
+          <nav class="side-nav">
+            <a data-nav href="marketplace.html">Campaign marketplace</a>
+            <a data-nav href="campaign-detail.html">Campaign detail</a>
+            <a data-nav href="proposal.html">Proposal / Bid</a>
+          </nav>
+        </aside>
+
+        <section class="main">
+          <div class="page-header">
+            <div>
+              <h1>Influencer profile</h1>
+              <p>Build your credibility so brands can confidently invite you.</p>
+            </div>
+            <div class="actions">
+              <a class="btn" href="marketplace.html">Browse campaigns</a>
+              <button class="btn btn-primary" form="profileForm" type="submit">Save changes</button>
+            </div>
+          </div>
+
+          <form id="profileForm" class="form" data-toast="Profile saved (demo)">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Profile info</p>
+                  <p class="card-sub">Name, bio, location, profile photo.</p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" class="input" value="Aarav Mehta" />
+                </div>
+                <div class="field">
+                  <label for="location">Location</label>
+                  <input id="location" class="input" value="Delhi, India" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="bio">Bio</label>
+                <textarea id="bio" class="textarea">Food + lifestyle creator. High-energy reels, authentic reviews, and great audience interaction.</textarea>
+              </div>
+              <div class="field">
+                <label for="photo">Profile photo</label>
+                <input id="photo" class="input" type="file" />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Social media</p>
+                  <p class="card-sub">Add stats to improve brand confidence.</p>
+                </div>
+              </div>
+
+              <div class="grid-2">
+                <div class="card card-muted">
+                  <strong>Instagram</strong>
+                  <div class="divider"></div>
+                  <div class="field">
+                    <label for="igUser">Username</label>
+                    <input id="igUser" class="input" value="@aarav.eats" />
+                  </div>
+                  <div class="form-row">
+                    <div class="field">
+                      <label for="igFollowers">Followers</label>
+                      <input id="igFollowers" class="input" value="128000" />
+                    </div>
+                    <div class="field">
+                      <label for="igEr">Engagement rate</label>
+                      <input id="igEr" class="input" value="4.8%" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card card-muted">
+                  <strong>YouTube / TikTok</strong>
+                  <div class="divider"></div>
+                  <div class="form-row">
+                    <div class="field">
+                      <label for="ytSubs">YouTube subscribers</label>
+                      <input id="ytSubs" class="input" value="24000" />
+                    </div>
+                    <div class="field">
+                      <label for="ttFollowers">TikTok followers</label>
+                      <input id="ttFollowers" class="input" value="56000" />
+                    </div>
+                  </div>
+                  <div class="helper">You can later add audience insights + demographics.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Categories</p>
+                  <p class="card-sub">Choose niches you create content for.</p>
+                </div>
+              </div>
+              <div class="card-row" data-chip-group>
+                <span class="pill pill-accent" data-chip>Fashion</span>
+                <span class="pill pill-accent active" data-chip>Food</span>
+                <span class="pill pill-accent" data-chip>Travel</span>
+                <span class="pill pill-accent" data-chip>Tech</span>
+                <span class="pill pill-accent" data-chip>Fitness</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Portfolio</p>
+                  <p class="card-sub">Upload photos, videos, and campaign screenshots.</p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="photos">Photos</label>
+                  <input id="photos" class="input" type="file" multiple />
+                </div>
+                <div class="field">
+                  <label for="videos">Videos</label>
+                  <input id="videos" class="input" type="file" multiple />
+                </div>
+              </div>
+              <div class="field">
+                <label for="shots">Campaign screenshots</label>
+                <input id="shots" class="input" type="file" multiple />
+              </div>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

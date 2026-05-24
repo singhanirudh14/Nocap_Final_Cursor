@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Campaign Marketplace</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Dashboard</a>
+          <a data-nav href="marketplace.html">Creators</a>
+          <a data-nav href="create-campaign.html">Campaigns</a>
+          <a data-nav href="chat.html">Messages</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="brand-dashboard.html">Back to dashboard</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="card">
+          <div class="page-header">
+            <div>
+              <h1>Search influencers</h1>
+              <p>Filter and discover creators, then invite them to your next campaign.</p>
+            </div>
+            <div class="actions">
+              <a class="btn" href="brand-dashboard.html">Dashboard</a>
+              <a class="btn btn-primary" href="create-campaign.html">Create campaign</a>
+            </div>
+          </div>
+
+          <div class="card card-muted">
+            <div class="form-row">
+              <div class="field">
+                <label for="category">Category</label>
+                <select id="category" class="select">
+                  <option>Fashion</option>
+                  <option>Food</option>
+                  <option>Tech</option>
+                  <option>Beauty</option>
+                  <option>Fitness</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="loc">Location</label>
+                <select id="loc" class="select">
+                  <option>Delhi</option>
+                  <option>Mumbai</option>
+                  <option>Bangalore</option>
+                  <option>India (all)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="followers">Followers</label>
+                <select id="followers" class="select">
+                  <option>10k–100k</option>
+                  <option>100k–500k</option>
+                  <option>500k+</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="list">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Meera Kapoor</p>
+                  <p class="card-sub">Fashion • 85k followers • 6.2% ER • India 78%</p>
+                </div>
+                <div class="card-row">
+                  <a class="btn btn-sm" href="influencer-profile.html">View profile</a>
+                  <a class="btn btn-sm btn-primary" href="create-campaign.html">Invite to campaign</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Aarav Mehta</p>
+                  <p class="card-sub">Fashion • 120k followers • 5.8% ER • India 82%</p>
+                </div>
+                <div class="card-row">
+                  <a class="btn btn-sm" href="influencer-profile.html">View profile</a>
+                  <a class="btn btn-sm btn-primary" href="create-campaign.html">Invite to campaign</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Aditi Kapoor</p>
+                  <p class="card-sub">Lifestyle • 200k followers • 4.9% ER • India 70%</p>
+                </div>
+                <div class="card-row">
+                  <a class="btn btn-sm" href="influencer-profile.html">View profile</a>
+                  <a class="btn btn-sm btn-primary" href="create-campaign.html">Invite to campaign</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

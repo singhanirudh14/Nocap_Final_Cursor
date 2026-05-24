@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Brand Dashboard</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Dashboard</a>
+          <a data-nav href="create-campaign.html">Create campaign</a>
+          <a data-nav href="applications.html">Applications</a>
+          <a data-nav href="chat.html">Messages</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="index.html">Public site</a>
+          <a class="btn btn-primary" href="create-campaign.html">Publish campaign</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="app">
+        <aside class="sidebar">
+          <div class="side-title">Brand</div>
+          <nav class="side-nav" aria-label="Brand sidebar">
+            <a data-nav href="brand-dashboard.html">Dashboard</a>
+            <a data-nav href="create-campaign.html">Create campaign</a>
+            <a data-nav href="applications.html">Applications</a>
+            <a data-nav href="ai-recommendations.html">AI recommendations</a>
+            <a data-nav href="marketplace.html">Influencer marketplace</a>
+            <a data-nav href="chat.html">Messages</a>
+            <a data-nav href="payment.html">Payments</a>
+            <a data-nav href="reviews.html">Reviews</a>
+          </nav>
+          <div class="divider"></div>
+          <div class="side-title">Switch</div>
+          <nav class="side-nav">
+            <a data-nav href="influencer-dashboard.html">Influencer dashboard</a>
+            <a data-nav href="admin.html">Admin panel</a>
+          </nav>
+        </aside>
+
+        <section class="main">
+          <div class="page-header">
+            <div>
+              <h1>Brand dashboard</h1>
+              <p>Manage campaigns, review applications, get AI-picked creators, and track spend/finance.</p>
+            </div>
+            <div class="actions">
+              <a class="btn" href="applications.html">View applications</a>
+              <a class="btn btn-primary" href="create-campaign.html">Create campaign</a>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="k">Active campaigns</div>
+              <div class="v">3</div>
+            </div>
+            <div class="stat">
+              <div class="k">Influencers applied</div>
+              <div class="v">18</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total spending</div>
+              <div class="v">₹ 3,40,000</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <p class="card-title">Campaigns</p>
+                <p class="card-sub">Applications and budgets at a glance.</p>
+              </div>
+              <span class="pill">Last 30 days</span>
+            </div>
+
+            <table class="table" aria-label="Campaign list">
+              <thead>
+                <tr>
+                  <th>Campaign name</th>
+                  <th>Applications</th>
+                  <th>Budget</th>
+                  <th>Status</th>
+                  <th class="right">Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Launch Week Reels</strong><div class="card-sub">Instagram • Delhi</div></td>
+                  <td>9</td>
+                  <td>₹25k</td>
+                  <td><span class="pill">Active</span></td>
+                  <td class="right"><a class="btn btn-sm" href="applications.html">View applications</a></td>
+                </tr>
+                <tr>
+                  <td><strong>PR / Tasting Event</strong><div class="card-sub">Event • Delhi</div></td>
+                  <td>6</td>
+                  <td>₹40k</td>
+                  <td><span class="pill">Reviewing</span></td>
+                  <td class="right"><a class="btn btn-sm" href="applications.html">View applications</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Menu Photography Pack</strong><div class="card-sub">Instagram • NCR</div></td>
+                  <td>3</td>
+                  <td>₹18k</td>
+                  <td><span class="pill">Draft</span></td>
+                  <td class="right"><a class="btn btn-sm" href="create-campaign.html">Edit</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid-2" style="margin-top:14px;">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">AI creator recommendations</p>
+                  <p class="card-sub">Suggested influencers based on your brief, category, and past performance.</p>
+                </div>
+                <span class="pill pill-accent">AI</span>
+              </div>
+              <div class="list">
+                <div class="card card-muted">
+                  <strong>Top Food Creators — Delhi</strong>
+                  <div class="card-sub">3 creators matched for “Launch Week Reels”.</div>
+                </div>
+                <div class="card card-muted">
+                  <strong>Brand-safe creators</strong>
+                  <div class="card-sub">High compliance score, consistent delivery.</div>
+                </div>
+                <div class="card card-muted">
+                  <strong>High-engagement nano creators</strong>
+                  <div class="card-sub">Perfect for niche, high-ROI campaigns.</div>
+                </div>
+              </div>
+              <div class="divider"></div>
+              <a class="btn btn-sm btn-primary" href="applications.html">View recommended applicants</a>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Marketing finance</p>
+                  <p class="card-sub">Pay later for campaigns with a FYUTR.AI credit line.</p>
+                </div>
+                <span class="pill pill-green">Finance</span>
+              </div>
+              <div class="list">
+                <div class="card card-muted">
+                  <strong>Pay later at checkout</strong>
+                  <div class="card-sub">Shortlisted creators can be paid via a “Pay later with FYUTR.AI Finance” option.</div>
+                </div>
+                <div class="card card-muted">
+                  <strong>Marketing loan</strong>
+                  <div class="card-sub">We review your credit profile and assign a marketing credit line.</div>
+                </div>
+                <div class="card card-muted">
+                  <strong>Credit line usage</strong>
+                  <div class="card-sub">Use it to fund campaigns, then repay flexibly.</div>
+                </div>
+              </div>
+              <div class="divider"></div>
+              <a class="btn btn-sm btn-primary" href="marketing-finance.html">Open finance workspace</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

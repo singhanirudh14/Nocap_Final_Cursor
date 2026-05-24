@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Sign up</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="index.html#how">How it works</a>
+          <a data-nav href="marketplace.html">Campaigns</a>
+          <a data-nav href="influencer-profile.html">Creators</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" data-nav href="login.html">Login</a>
+          <a class="btn btn-primary" data-nav href="signup.html">Sign up</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <p class="card-title">Create your FYUTR.AI account</p>
+                <p class="card-sub">Signup as <strong data-role-label>Brand</strong> and start collaborating.</p>
+              </div>
+              <span class="pill pill-accent">Sign up</span>
+            </div>
+
+            <div class="role-toggle" data-role-toggle>
+              <button type="button" class="active" data-role="brand">Brand</button>
+              <button type="button" data-role="influencer">Influencer</button>
+            </div>
+
+            <div class="divider"></div>
+
+            <form class="form" data-toast="Account created (demo)">
+              <input type="hidden" name="role" value="brand" />
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" class="input" name="name" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="phone">Phone number</label>
+                  <input id="phone" class="input" name="phone" placeholder="+91…" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" class="input" type="email" name="email" placeholder="name@company.com" required />
+                </div>
+                <div class="field">
+                  <label for="password">Password</label>
+                  <input id="password" class="input" type="password" name="password" placeholder="••••••••" required />
+                </div>
+              </div>
+
+              <div class="card card-muted">
+                <strong>Social login</strong>
+                <div class="card-sub">Use Google to continue fast. Connect Instagram after signup if needed.</div>
+                <div class="card-row" style="margin-top:10px;">
+                  <button class="btn btn-sm" type="button">Continue with Google</button>
+                  <button class="btn btn-sm" type="button">Continue with Instagram</button>
+                </div>
+              </div>
+
+              <div class="card-row" style="justify-content:space-between; align-items:center;">
+                <a class="pill" href="login.html">Already have an account? Login</a>
+                <button class="btn btn-primary" type="submit">Create account</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <p class="card-title" style="margin:0 0 8px;">What you get</p>
+            <div class="list">
+              <div class="card card-muted">
+                <strong>Campaign marketplace</strong>
+                <div class="card-sub">Discover campaigns (creators) or discover creators (brands).</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Bids & proposals</strong>
+                <div class="card-sub">Clear pricing, deliverables, and timelines.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Chat + file sharing</strong>
+                <div class="card-sub">Discuss briefs, share assets, keep context.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Escrow payments</strong>
+                <div class="card-sub">Funds held until work is approved—trusted payouts.</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <div class="card-row">
+              <a class="btn btn-sm" href="brand-dashboard.html">Preview brand UI</a>
+              <a class="btn btn-sm" href="influencer-dashboard.html">Preview creator UI</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

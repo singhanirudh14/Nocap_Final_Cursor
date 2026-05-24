@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Brand Login</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="brand-dashboard.html">Brand dashboard</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" data-nav href="creator-login.html">Creator login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <p class="card-title">Brand login</p>
+                <p class="card-sub">Access your brand dashboard, AI recommendations, and marketing finance tools.</p>
+              </div>
+              <span class="pill pill-accent">Brand</span>
+            </div>
+
+            <form class="form" data-toast="Brand logged in (demo)">
+              <div class="field">
+                <label for="email">Work email</label>
+                <input id="email" class="input" type="email" name="email" placeholder="you@brand.com" required />
+              </div>
+              <div class="field">
+                <label for="password">Password</label>
+                <input id="password" class="input" type="password" name="password" placeholder="••••••••" required />
+              </div>
+
+              <div class="card-row" style="justify-content:space-between; align-items:center;">
+                <button class="btn btn-primary" type="submit">Login as brand</button>
+                <a class="btn" href="brand-dashboard.html">Skip to dashboard (demo)</a>
+              </div>
+
+              <div class="divider"></div>
+              <div class="card-row" style="justify-content:space-between; align-items:center;">
+                <a class="pill" href="brand-onboarding.html">New brand? Create account</a>
+                <button class="btn" type="button">Login with Google</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <p class="card-title" style="margin:0 0 8px;">What brands get</p>
+            <div class="list">
+              <div class="card card-muted">
+                <strong>AI creator recommendations</strong>
+                <div class="card-sub">Suggested creators based on your brief and past campaigns.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Marketing finance & pay later</strong>
+                <div class="card-sub">Apply for a credit line and pay for campaigns over time.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Campaign dashboard</strong>
+                <div class="card-sub">Track bids (coins + ₹), approvals, and performance.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

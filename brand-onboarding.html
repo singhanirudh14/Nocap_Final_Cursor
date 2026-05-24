@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Brand Onboarding</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="marketplace.html">Creators</a>
+          <a data-nav href="brand-dashboard.html">Dashboard</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="card">
+          <div class="page-header">
+            <div>
+              <h1>Tell us about your brand</h1>
+              <p>This helps power AI influencer recommendations and better campaign matches.</p>
+            </div>
+          </div>
+
+          <form class="form" data-toast="Onboarding saved (demo)">
+            <div class="form-row">
+              <div class="field">
+                <label for="bname">Brand name</label>
+                <input id="bname" class="input" placeholder="e.g., Cafe Bloom" required />
+              </div>
+              <div class="field">
+                <label for="industry">Industry</label>
+                <select id="industry" class="select">
+                  <option>Fashion</option>
+                  <option>Food</option>
+                  <option>Tech</option>
+                  <option>Beauty</option>
+                  <option>Fitness</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="site">Website</label>
+                <input id="site" class="input" placeholder="https://yourbrand.com" />
+              </div>
+              <div class="field">
+                <label for="ig">Instagram handle</label>
+                <input id="ig" class="input" placeholder="@yourbrand" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="size">Company size</label>
+                <select id="size" class="select">
+                  <option>Startup</option>
+                  <option>Small</option>
+                  <option>Medium</option>
+                  <option>Enterprise</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="loc">Location</label>
+                <input id="loc" class="input" placeholder="City, Country" />
+              </div>
+            </div>
+
+            <div class="card-row" style="justify-content:flex-end;">
+              <a class="btn" href="brand-dashboard.html">Skip for now</a>
+              <a class="btn btn-primary" href="marketplace.html">Continue to platform</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

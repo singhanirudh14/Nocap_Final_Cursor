@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Marketing Finance</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Brand</a>
+          <a data-nav href="payment.html">Payments</a>
+          <a data-nav href="marketing-finance.html">Marketing finance</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="applications.html">Applications</a>
+          <a class="btn btn-primary" href="payment.html">Back to escrow</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <div class="card">
+            <div class="page-header">
+              <div>
+                <h1>FYUTR.AI campaign financing</h1>
+                <p>Spread campaign payments over time while creators still get paid upfront.</p>
+              </div>
+              <span class="pill pill-green">FYUTR.AI Finance</span>
+            </div>
+
+            <div class="card card-muted">
+              <strong>Campaign budget</strong>
+              <div class="card-sub">₹2,00,000</div>
+            </div>
+
+            <form class="form" data-toast="Financing plan submitted (demo)">
+              <div class="form-row">
+                <div class="field">
+                  <label for="down">Down payment</label>
+                  <input id="down" class="input" placeholder="₹40,000" />
+                </div>
+                <div class="field">
+                  <label for="remain">Remaining amount</label>
+                  <input id="remain" class="input" placeholder="₹1,60,000" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Select plan</label>
+                <div class="card-row" data-chip-group>
+                  <span class="pill pill-accent" data-chip>3 Months</span>
+                  <span class="pill pill-accent" data-chip>6 Months</span>
+                  <span class="pill pill-accent" data-chip>12 Months</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Estimated monthly payment</label>
+                <input class="input" placeholder="₹28,000" />
+              </div>
+
+              <div class="card-row" style="justify-content:flex-end;">
+                <button class="btn btn-primary" type="submit">Apply for financing</button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="card">
+            <p class="card-title" style="margin:0;">How “Pay later” works</p>
+            <p class="card-sub">For shortlisted creators at payment time.</p>
+            <div class="divider"></div>
+            <div class="list">
+              <div class="card card-muted">
+                <strong>1) Brand shortlists creators</strong>
+                <div class="card-sub">Select which creators you want to work with.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>2) Choose “Pay later with FYUTR.AI Finance”</strong>
+                <div class="card-sub">Instead of paying upfront, draw from your credit line.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>3) Creator still gets escrow</strong>
+                <div class="card-sub">Funds reach escrow as if you’d paid immediately.</div>
+              </div>
+              <div class="card card-muted">
+                <strong>4) Brand repays over time</strong>
+                <div class="card-sub">You repay FYUTR.AI Finance on a flexible schedule.</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <a class="btn btn-sm" href="payment.html">Back to payment page</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

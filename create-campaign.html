@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Create Campaign</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Dashboard</a>
+          <a data-nav href="create-campaign.html">Create campaign</a>
+          <a data-nav href="applications.html">Applications</a>
+          <a data-nav href="chat.html">Messages</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="brand-dashboard.html">Back</a>
+          <button class="btn btn-primary" form="campaignForm" type="submit">Publish campaign</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="app">
+        <aside class="sidebar">
+          <div class="side-title">Campaign</div>
+          <nav class="side-nav">
+            <a data-nav href="create-campaign.html">Create</a>
+            <a data-nav href="applications.html">Applications</a>
+            <a data-nav href="payment.html">Payments</a>
+          </nav>
+          <div class="divider"></div>
+          <div class="side-title">Shortcuts</div>
+          <nav class="side-nav">
+            <a data-nav href="marketplace.html">Find creators</a>
+            <a data-nav href="chat.html">Message</a>
+          </nav>
+        </aside>
+
+        <section class="main">
+          <div class="page-header">
+            <div>
+              <h1>Create campaign</h1>
+              <p>Publish a brief and start receiving influencer proposals.</p>
+            </div>
+            <div class="actions">
+              <a class="btn" href="brand-dashboard.html">Dashboard</a>
+              <button class="btn btn-primary" form="campaignForm" type="submit">Publish</button>
+            </div>
+          </div>
+
+          <form id="campaignForm" class="form" data-toast="Campaign published (demo)">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Basics</p>
+                  <p class="card-sub">Title, brand, objective, and description.</p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="title">Campaign title</label>
+                  <input id="title" class="input" placeholder="e.g., Launch Week Reels" required />
+                </div>
+                <div class="field">
+                  <label for="brand">Brand name</label>
+                  <input id="brand" class="input" placeholder="e.g., Cafe Bloom" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="desc">Campaign description</label>
+                <textarea id="desc" class="textarea" placeholder="What is the campaign about? What content style do you want?" required></textarea>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Platform & budget</p>
+                  <p class="card-sub">Where it runs and what you can spend.</p>
+                </div>
+              </div>
+
+              <div class="grid-2">
+                <div class="card card-muted">
+                  <strong>Platform</strong>
+                  <div class="divider"></div>
+                  <div class="card-row" data-chip-group>
+                    <span class="pill pill-accent" data-chip>Instagram</span>
+                    <span class="pill pill-accent" data-chip>YouTube</span>
+                    <span class="pill pill-accent" data-chip>TikTok</span>
+                  </div>
+                </div>
+                <div class="card card-muted">
+                  <strong>Budget range</strong>
+                  <div class="divider"></div>
+                  <div class="form-row">
+                    <div class="field">
+                      <label for="min">Min</label>
+                      <input id="min" class="input" placeholder="₹ 15,000" required />
+                    </div>
+                    <div class="field">
+                      <label for="max">Max</label>
+                      <input id="max" class="input" placeholder="₹ 60,000" required />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Deliverables</p>
+                  <p class="card-sub">What the creator must produce.</p>
+                </div>
+              </div>
+              <div class="grid-2">
+                <div class="field">
+                  <label for="del1">Deliverable 1</label>
+                  <input id="del1" class="input" placeholder="1 Reel" required />
+                </div>
+                <div class="field">
+                  <label for="del2">Deliverable 2</label>
+                  <input id="del2" class="input" placeholder="2 Stories" />
+                </div>
+              </div>
+              <div class="helper">In a real build, this is a dynamic list (add/remove items).</div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Targeting & deadline</p>
+                  <p class="card-sub">Audience, location, and campaign end date.</p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="aud">Target audience</label>
+                  <input id="aud" class="input" placeholder="Age, interests, geography…" />
+                </div>
+                <div class="field">
+                  <label for="deadline">Deadline</label>
+                  <input id="deadline" class="input" type="date" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <p class="card-title">Payment method</p>
+                  <p class="card-sub">Choose how you want to fund this campaign.</p>
+                </div>
+              </div>
+              <div class="list">
+                <label class="field" style="display:flex; align-items:center; gap:8px;">
+                  <input type="radio" name="pay" checked />
+                  <span>Pay full amount</span>
+                </label>
+                <label class="field" style="display:flex; align-items:center; gap:8px;">
+                  <input type="radio" name="pay" />
+                  <span>Use FYUTR.AI financing</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="card-row" style="justify-content:space-between; align-items:center;">
+              <a class="pill" href="brand-dashboard.html">Cancel</a>
+              <a class="btn" href="marketing-finance.html">Preview financing</a>
+              <a class="btn btn-primary" href="campaign-published.html">Continue</a>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

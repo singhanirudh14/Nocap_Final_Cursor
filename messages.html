@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Chat</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Brand</a>
+          <a data-nav href="influencer-dashboard.html">Influencer</a>
+          <a data-nav href="chat.html">Messages</a>
+          <a data-nav href="payment.html">Payments</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="applications.html">Applications</a>
+          <a class="btn btn-primary" href="payment.html">Escrow</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" style="padding:18px 0;">
+      <div class="chat">
+        <aside class="chat-panel">
+          <div class="card-header" style="margin-bottom:10px;">
+            <div>
+              <p class="card-title">Conversations</p>
+              <p class="card-sub">Brand ↔ Creator</p>
+            </div>
+          </div>
+          <div class="chat-list">
+            <div class="chat-item">
+              <strong>Meera Kapoor</strong>
+              <small>Launch Week Reels • “Can deliver in 10 days…”</small>
+            </div>
+            <div class="chat-item">
+              <strong>Aarav Mehta</strong>
+              <small>Launch Week Reels • “Hook-first edit…”</small>
+            </div>
+            <div class="chat-item">
+              <strong>Sana Qureshi</strong>
+              <small>Launch Week Reels • “Date night angle…”</small>
+            </div>
+          </div>
+        </aside>
+
+        <section class="chat-panel">
+          <div class="chat-thread">
+            <div class="card-header" style="margin-bottom:10px;">
+              <div>
+                <p class="card-title">Cafe Bloom ↔ Aarav Mehta</p>
+                <p class="card-sub">Campaign discussion • Files • Timeline</p>
+              </div>
+              <span class="pill">Online</span>
+            </div>
+
+            <div class="chat-messages" aria-label="Messages">
+              <div class="msg"><strong>Brand:</strong> Hi Aarav—can you confirm deliverables and usage rights?</div>
+              <div class="msg me"><strong>You:</strong> Yes—2 posts + 3 stories. Organic usage included; paid usage add-on.</div>
+              <div class="msg"><strong>Brand:</strong> Great. Can you share a moodboard?</div>
+              <div class="msg me"><strong>You:</strong> Uploading now. Also proposing a “launch week” hook + menu hero shots.</div>
+            </div>
+
+            <form class="composer" data-toast="Message sent (demo)">
+              <input class="input" placeholder="Type a message…" />
+              <button class="btn" type="button">Attach</button>
+              <button class="btn btn-primary" type="submit">Send</button>
+            </form>
+          </div>
+        </section>
+
+        <aside class="chat-panel">
+          <div class="card-header" style="margin-bottom:10px;">
+            <div>
+              <p class="card-title">Campaign context</p>
+              <p class="card-sub">Launch Week Reels</p>
+            </div>
+          </div>
+
+          <div class="list">
+            <div class="card card-muted">
+              <strong>Deliverables</strong>
+              <div class="card-sub">2 posts • 3 stories</div>
+            </div>
+            <div class="card card-muted">
+              <strong>Timeline</strong>
+              <div class="card-sub">14 days • 1 revision</div>
+            </div>
+            <div class="card card-muted">
+              <strong>Budget</strong>
+              <div class="card-sub">₹25k range • Proposal ₹35k</div>
+            </div>
+            <div class="card card-muted">
+              <strong>Files</strong>
+              <div class="card-sub">Brief.pdf • Moodboard.png</div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+          <div class="card-row">
+            <a class="btn btn-sm" href="campaign-detail.html">View campaign</a>
+            <a class="btn btn-sm btn-primary" href="payment.html">Fund escrow</a>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

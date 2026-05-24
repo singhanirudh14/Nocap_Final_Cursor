@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — AI Creator Recommendations</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Brand</a>
+          <a data-nav href="applications.html">Applications</a>
+          <a data-nav href="ai-recommendations.html">AI recommendations</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="marketplace.html">Marketplace</a>
+          <a class="btn btn-primary" href="create-campaign.html">Create campaign</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <section class="card">
+            <div class="page-header">
+              <div>
+                <h1>AI creator recommendations</h1>
+                <p>Suggested influencers based on your campaign brief, vertical, and past performance.</p>
+              </div>
+              <span class="pill pill-accent">AI</span>
+            </div>
+
+            <div class="card card-muted">
+              <div class="form-row">
+                <div class="field">
+                  <label for="camp">Campaign</label>
+                  <select id="camp" class="select">
+                    <option>Launch Week Reels (Cafe Bloom)</option>
+                    <option>PR / Tasting Event</option>
+                    <option>Menu Photography Pack</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="focus">Objective focus</label>
+                  <select id="focus" class="select">
+                    <option>Footfall / visits</option>
+                    <option>Awareness</option>
+                    <option>Content bank</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <h2 class="section-title">Matches for “Launch Week Reels”</h2>
+            <div class="grid-3">
+              <div class="card card-muted">
+                <div class="card-header">
+                  <div>
+                    <p class="card-title">Meera Kapoor</p>
+                    <p class="card-sub">Food • 76k followers • 6.1% ER</p>
+                  </div>
+                  <span class="pill">AI score: 92</span>
+                </div>
+                <div class="card-sub"><strong>Why matched:</strong> Food + Delhi, strong story-led reels, high saves.</div>
+                <div class="divider"></div>
+                <div class="card-row">
+                  <a class="btn btn-sm" href="influencer-profile.html">View profile</a>
+                  <a class="btn btn-sm btn-primary" href="applications.html">View bid</a>
+                </div>
+              </div>
+
+              <div class="card card-muted">
+                <div class="card-header">
+                  <div>
+                    <p class="card-title">Aarav Mehta</p>
+                    <p class="card-sub">Food/Lifestyle • 128k followers • 4.8% ER</p>
+                  </div>
+                  <span class="pill">AI score: 88</span>
+                </div>
+                <div class="card-sub"><strong>Why matched:</strong> Past restaurant collabs with high click-through, strong hook intros.</div>
+                <div class="divider"></div>
+                <div class="card-row">
+                  <a class="btn btn-sm" href="influencer-profile.html">View profile</a>
+                  <a class="btn btn-sm btn-primary" href="applications.html">View bid</a>
+                </div>
+              </div>
+
+              <div class="card card-muted">
+                <div class="card-header">
+                  <div>
+                    <p class="card-title">Sana Qureshi</p>
+                    <p class="card-sub">Travel • 92k followers • 5.4% ER</p>
+                  </div>
+                  <span class="pill">AI score: 84</span>
+                </div>
+                <div class="card-sub"><strong>Why matched:</strong> “Date night” content, good night-time low-light performance.</div>
+                <div class="divider"></div>
+                <div class="card-row">
+                  <a class="btn btn-sm" href="influencer-profile.html">View profile</a>
+                  <a class="btn btn-sm btn-primary" href="applications.html">View bid</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <aside class="card">
+            <p class="card-title" style="margin:0;">Filters</p>
+            <p class="card-sub">Refine which creators are surfaced.</p>
+            <div class="divider"></div>
+            <div class="form">
+              <div class="field">
+                <label for="cat">Category</label>
+                <select id="cat" class="select">
+                  <option>Food</option>
+                  <option>Fashion</option>
+                  <option>Travel</option>
+                  <option>Tech</option>
+                  <option>Fitness</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="size">Follower band</label>
+                <select id="size" class="select">
+                  <option>Nano (1k–10k)</option>
+                  <option>Micro (10k–100k)</option>
+                  <option>Macro (100k+)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="loc">Location</label>
+                <input id="loc" class="input" value="Delhi NCR" />
+              </div>
+              <div class="field">
+                <label for="safe">Brand safety</label>
+                <select id="safe" class="select">
+                  <option>Standard</option>
+                  <option>Strict</option>
+                </select>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

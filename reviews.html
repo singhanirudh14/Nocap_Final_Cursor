@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FYUTR.AI — Ratings & Reviews</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="FYUTR.AI home">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span>FYUTR.AI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a data-nav href="brand-dashboard.html">Brand</a>
+          <a data-nav href="influencer-dashboard.html">Influencer</a>
+          <a data-nav href="reviews.html">Reviews</a>
+          <a data-nav href="payment.html">Payments</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-ghost" href="chat.html">Chat</a>
+          <a class="btn btn-primary" href="brand-dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="split">
+          <div class="card">
+            <div class="page-header">
+              <div>
+                <h1>Ratings & reviews</h1>
+                <p>After completion, brands rate creators and creators rate brands.</p>
+              </div>
+            </div>
+
+            <div class="card card-muted">
+              <strong>Campaign:</strong> Launch Week Reels
+              <div class="card-sub">Leave a quick rating and an optional note.</div>
+            </div>
+
+            <div class="divider"></div>
+
+            <form class="form" data-toast="Review submitted (demo)">
+              <div class="field">
+                <label>Rating</label>
+                <input type="hidden" name="rating" value="0" />
+                <div class="card-row" style="align-items:center; justify-content:space-between;">
+                  <div class="stars" data-stars>
+                    <div class="star" data-value="1">★</div>
+                    <div class="star" data-value="2">★</div>
+                    <div class="star" data-value="3">★</div>
+                    <div class="star" data-value="4">★</div>
+                    <div class="star" data-value="5">★</div>
+                  </div>
+                  <span class="pill" data-rating-out>—</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="note">Written review (optional)</label>
+                <textarea id="note" class="textarea" placeholder="What went well? Any improvements?"></textarea>
+              </div>
+
+              <div class="card-row" style="justify-content:flex-end;">
+                <button class="btn btn-primary" type="submit">Submit review</button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="card">
+            <p class="card-title" style="margin:0;">Recent reviews</p>
+            <p class="card-sub">Example feed (static).</p>
+            <div class="divider"></div>
+            <div class="list">
+              <div class="card card-muted">
+                <strong>Brand → Creator</strong>
+                <div class="card-sub">“Great communication and on-time delivery.” — 5★</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Creator → Brand</strong>
+                <div class="card-sub">“Clear brief, fast approvals, smooth escrow.” — 5★</div>
+              </div>
+              <div class="card card-muted">
+                <strong>Brand → Creator</strong>
+                <div class="card-sub">“Strong hook and edits; would collaborate again.” — 4★</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+
